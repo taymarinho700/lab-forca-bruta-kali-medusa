@@ -43,6 +43,7 @@ Projeto prático de laboratório em cibersegurança focado em descoberta de serv
 - `images/10-medusa-smbnt.png`: execução do Medusa v2.3 com o módulo `smbnt`.
 - `images/11-smbclient-shares.png`: listagem de partilhas SMB (`print$`, `tmp`, `opt`, `IPC$`, `ADMIN$`, `msfadmin`).
 
+
 ### Pré-visualização das evidências
 
 ![Nmap FTP](images/01-nmap-ftp-versao.png)
@@ -56,4 +57,10 @@ Projeto prático de laboratório em cibersegurança focado em descoberta de serv
 ![Enumeração SMB RID](images/09-smb-enumeracao-rid.png)
 ![Medusa SMBNT](images/10-medusa-smbnt.png)
 ![Partilhas SMB](images/11-smbclient-shares.png)
+
+- ### Execução rápida do script
+
+```bash
+chmod +x scripts/check_ftp_banner.sh
+./scripts/check_ftp_banner.sh 192.168.175.134
 
