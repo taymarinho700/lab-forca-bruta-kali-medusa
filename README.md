@@ -45,15 +45,15 @@ Projeto prático de laboratório em cibersegurança focado em descoberta de serv
 
 ### Pré-visualização das evidências
 
-<img src="images/01-nmap-ftp-versao.png" alt="Nmap FTP" width="650">
-<img src="images/02-nc-vsftpd-banner.png" alt="Nmap FTP" width="650">
-<img src="images/03-medusa-ftp-erro.png" alt="Nmap FTP" width="650">
-<img src="images/04-hydra-ftp-ip-errado.png" alt="Nmap FTP" width="650">
-<img src="images/05-hydra-ftp-sucesso.png" alt="Nmap FTP" width="650">
-<img src="images/06-medusa-http-erro-ip.jpg" alt="Nmap FTP" width="650">
-<img src="images/07-curl-dvwa-headers.png" alt="Nmap FTP" width="650">
-<img src="images/08-medusa-http-opcoes.png" alt="Nmap FTP" width="650">
-<img src="images/09-smb-enumeracao-rid.png" alt="Nmap FTP" width="650">
-<img src="images/10-medusa-smbnt.png" alt="Nmap FTP" width="650">
-<img src="images/11-smbclient-shares.png" alt="Nmap FTP" width="650">
+![Nmap FTP](images/01-nmap-ftp-versao.png)
+![Banner vsFTPd](images/02-nc-vsftpd-banner.png)
+![Erro Medusa FTP](images/03-medusa-ftp-erro.png)
+![Hydra IP errado](images/04-hydra-ftp-ip-errado.png)
+![Hydra FTP sucesso](images/05-hydra-ftp-sucesso.png)
+![Medusa HTTP erro IP](images/06-medusa-http-erro-ip.jpg)
+![Cabeçalhos DVWA](images/07-curl-dvwa-headers.png)
+![Opções Medusa HTTP](images/08-medusa-http-opcoes.png)
+![Enumeração SMB RID](images/09-smb-enumeracao-rid.png)
+![Medusa SMBNT](images/10-medusa-smbnt.png)
+![Partilhas SMB](images/11-smbclient-shares.png)
 
