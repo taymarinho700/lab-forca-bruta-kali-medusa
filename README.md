@@ -43,4 +43,17 @@ Projeto prático de laboratório em cibersegurança focado em descoberta de serv
 - `images/10-medusa-smbnt.png`: execução do Medusa v2.3 com o módulo `smbnt`.
 - `images/11-smbclient-shares.png`: listagem de partilhas SMB (`print$`, `tmp`, `opt`, `IPC$`, `ADMIN$`, `msfadmin`).
 
-![...](images/...)
+### Pré-visualização das evidências
+
+![Nmap FTP](images/01-nmap-ftp-versao.png)
+![Banner vsFTPd](images/02-nc-vsftpd-banner.png)
+![Erro Medusa FTP](images/03-medusa-ftp-erro.png)
+![Hydra IP errado](images/04-hydra-ftp-ip-errado.png)
+![Hydra FTP sucesso](images/05-hydra-ftp-sucesso.png)
+![Medusa HTTP erro IP](images/06-medusa-http-erro-ip.jpg)
+![Cabeçalhos DVWA](images/07-curl-dvwa-headers.png)
+![Opções Medusa HTTP](images/08-medusa-http-opcoes.png)
+![Enumeração SMB RID](images/09-smb-enumeracao-rid.png)
+![Medusa SMBNT](images/10-medusa-smbnt.png)
+![Partilhas SMB](images/11-smbclient-shares.png)
+
