@@ -1,7 +1,6 @@
 # lab-forca-bruta-kali-medusa
-Simulação de força bruta em laboratório isolado (Kali Linux, Metasploitable 2, Medusa e Hydra) e medidas de prevenção.
 
-Simulação de Força Bruta e Medidas de Prevenção (Kali Linux + Medusa)
+Simulação de força bruta em laboratório isolado (Kali Linux, Metasploitable 2, Medusa e Hydra) e medidas de prevenção.
 
 Projeto prático de laboratório em cibersegurança focado em descoberta de serviços, testes de autenticação contra alvos vulneráveis em rede isolada e análise de controles defensivos.
 
