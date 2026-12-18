@@ -57,3 +57,5 @@ Projeto prático de laboratório em cibersegurança focado em descoberta de serv
 ![Medusa SMBNT](images/10-medusa-smbnt.png)
 ![Partilhas SMB](images/11-smbclient-shares.png)
 
+<img src="images/01-nmap-ftp-versao.png" alt="Nmap FTP" width="650">
+
