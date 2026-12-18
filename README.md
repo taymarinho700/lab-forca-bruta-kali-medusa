@@ -27,5 +27,20 @@ Projeto prático de laboratório em cibersegurança focado em descoberta de serv
 ## Estrutura do Repositório
 - `wordlists/`: listas de usuários e senhas de laboratório.
 - `scripts/`: checagem simples de banner/conectividade.
-- `notes/`: resumo de falhas, lições aprendidas e recomendações.
 - `images/`: capturas de tela do laboratório.
+
+## Evidências do Laboratório
+
+- `images/01-nmap-ftp-versao.png`: identificação da porta `21/tcp` aberta com `vsftpd 2.3.4` no alvo `192.168.175.134`.
+- `images/02-nc-vsftpd-banner.png`: confirmação de conectividade e banner `220 (vsFTPd 2.3.4)` via Netcat.
+- `images/03-medusa-ftp-erro.png`: falha recorrente do módulo `ftp.mod` no Medusa v2.3 (`medusaReceive returned no data.` e `Unknown ftp.mod module state -1`).
+- `images/04-hydra-ftp-ip-errado.png`: erro de ligação no Hydra ao apontar para o IP incorreto (`102.168.175.134`).
+- `images/05-hydra-ftp-sucesso.png`: validação complementar com Hydra v9.7 no FTP (`msfadmin:msfadmin`).
+- `images/06-medusa-http-erro-ip.jpg`: tentativa inicial no Medusa HTTP com IP incorreto, avisos de método inválido e falha na porta 80.
+- `images/07-curl-dvwa-headers.png`: confirmação do endpoint `/dvwa/login.php` em `192.168.175.134` (`HTTP/1.1 200 OK`).
+- `images/08-medusa-http-opcoes.png`: consulta `medusa -M http -q` detalhando as opções reais do `http.mod (2.1)`.
+- `images/09-smb-enumeracao-rid.png`: enumeração de contas/RIDs via SMB.
+- `images/10-medusa-smbnt.png`: execução do Medusa v2.3 com o módulo `smbnt`.
+- `images/11-smbclient-shares.png`: listagem de partilhas SMB (`print$`, `tmp`, `opt`, `IPC$`, `ADMIN$`, `msfadmin`).
+
+![...](images/...)
